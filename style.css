@@ -7,10 +7,10 @@
 
      --headline-font-family: "Fraunces";
      --sub-headline-font-family: "Fraunces";
-     --body-text-font-family: "Google Sans";
+     --body-text-font-family: "Give You Glory";
      --headline-font-size: 64px;
      --sub-headline-font-size: 30px;
-     --body-font-size: 16px;
+     --body-font-size: 20px;
 
      --space-xxs: 4px;
      --space-xs: 8px;
@@ -39,8 +39,9 @@ body {
      font-family: var(--headline-font-family);
      font-size: var(--headline-font-size);
      color: var(--ink-color);
-     letter-spacing: -4px;
+     letter-spacing: -5px;
      margin: 0px;
+     line-height: 64px;
 }
 
 .sub-headline {
@@ -61,9 +62,10 @@ body {
 
 .eyebrow {
      font-family: var(--body-text-font-family);
-     font-size: 12px;
+     font-size: 15px;
      color: var(--ink-color);
      opacity: 0.6;
+     font-weight: bold;
      letter-spacing: 0.5px;
      margin: 0px;
      margin-bottom: var(--space-xs);
@@ -133,6 +135,135 @@ body {
 
 .mobile-header-container {
      display: none;
+}
+
+.hero {
+     margin: 0 auto;
+     width: 80%;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     margin-top: var(--space-md);
+}
+.hero .eyebrow, .hero .headline, .hero .body-text {
+     text-align: center;
+     margin: 0px;
+}
+.hero .body-text {
+     margin-top: var(--space-md);
+}
+
+.hero .img-wrapper {
+     width: 70%;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: var(--space-md);
+     margin-top: var(--space-lg);
+}
+.hero .img-wrapper .hero-img {
+     width: 30%;
+}
+.hero .cta-wrapper {
+     display: flex;
+     gap: var(--space-md);
+     margin-top: var(--space-md);
+}
+.hero .cta-wrapper .cta {
+     padding: 0px var(--space-xs);
+     background: none;
+     color: var(--ink-color);
+     font-size: 25px;
+     font-weight: bold;
+     position: relative;
+     z-index: 0;
+}
+.hero .cta-wrapper .cta::after {
+     content: "";
+     position: absolute;
+     left: 0px;
+     bottom: -3px;
+     width: 100%;
+     height: 12px;
+     background: url(imgs/assets/line-highlight-scribble-underline-2-c37b8.webp) no-repeat;
+     background-size: cover;
+     transform: rotate(-2deg);
+}
+.hero .cta-wrapper .cta-alt {
+     background: var(--button-color);
+     border-radius: 50%;
+     color: white;
+     padding: var(--space-sm) var(--space-md);
+}
+.hero .cta-wrapper .cta-alt::after {
+     display: none;
+}
+
+.gallery {
+     background: var(--accent-color);
+     margin-top: var(--space-xxl);
+     padding: var(--space-xl) var(--space-xl);
+}
+.gallery-container {
+     width: 100%;
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+     gap: var(--space-md);
+     margin-top: var(--space-lg);
+}
+.gallery-container .card {
+     height: 500px;
+     background-size: cover;
+     background-position: center;
+}
+
+.gallery .headline {
+     font-size: 84px;
+     margin-bottom: var(--space-md);
+}
+.gallery .eyebrow {
+     margin: 0px;
+}
+
+.gallery #gallery-img-1 {
+     background: url(imgs/gallery/pexels-khoa-vo-2347168-5192030.jpg);
+     background-size: cover;
+     background-position: center;
+}
+.gallery #gallery-img-2 {
+     background: url(imgs/gallery/pexels-karina-ustiuzhanina-313369745-14122626.avif);
+     background-size: cover;
+     background-position: center;
+}
+.gallery #gallery-img-3 {
+     background: url(imgs/gallery/pexels-studio-naae-15863863-15554361.avif);
+     background-size: cover;
+     background-position: center;
+}
+.gallery #gallery-img-4 {
+     background: url(imgs/gallery/pexels-sungwoo-park-774864686-35223041.avif);
+     background-size: cover;
+     background-position: center;
+}
+.gallery #gallery-img-5 {
+     background: url(imgs/gallery/pexels-viktoria-alipatova-1083711-2130137.avif);
+     background-size: cover;
+     background-position: center;
+}
+.gallery #card-3 {
+     background: url(imgs/gallery/Paper-Texture.png);
+     background-size: cover;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     padding: var(--space-xl);
+     
+}
+.gallery-container #card-3 .body-text {
+          font-size: 30px;
+          text-align: center;
+          color: var(--ink-color);
+          font-weight: bold;
 }
 
 @media (max-width: 1000px) {
@@ -232,5 +363,28 @@ body {
 
      .mobile-nav-screen.show {
           display: block;
+     }
+
+     .hero .img-wrapper {
+          width: 100%;
+          gap: var(--space-sm)
+     }
+
+     .gallery {
+          padding: var(--space-md);
+     }
+     .gallery-container {
+          grid-template-columns: repeat(2, 1fr);
+          gap: var(--space-sm);
+     }
+     .gallery-container .card {
+          height: 200px;
+          width: 100%;
+     }
+     .gallery-container #card-3 {
+          padding: var(--space-sm);
+     }
+     .gallery-container #card-3 .body-text {
+          font-size: 16px;
      }
 }
