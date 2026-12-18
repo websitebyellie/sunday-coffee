@@ -3,14 +3,15 @@
      --ink-color: #2B1D16;
      --button-color: #c75c2f;
      --accent-color: #7C8B6F;
-     --card-color: #FFFBF5;
+     --card-color: #f7f7f7;
+     --card-accent-color: #9AAA8B;
 
      --headline-font-family: "Fraunces";
      --sub-headline-font-family: "Fraunces";
      --body-text-font-family: "Give You Glory";
      --headline-font-size: 64px;
-     --sub-headline-font-size: 30px;
-     --body-font-size: 20px;
+     --sub-headline-font-size: 40px;
+     --body-font-size: 25px;
 
      --space-xxs: 4px;
      --space-xs: 8px;
@@ -34,6 +35,9 @@ body {
      margin: 0px;
      padding: 0px;
 }
+body::-webkit-scrollbar {
+     display: none;
+}
 
 .headline {
      font-family: var(--headline-font-family);
@@ -48,7 +52,7 @@ body {
      font-family: var(--sub-headline-font-family);
      font-size: var(--sub-headline-font-size);
      color: var(--ink-color);
-     letter-spacing: -1px;
+     letter-spacing: -2px;
      margin: 0px;
 }
 
@@ -58,14 +62,15 @@ body {
      color: var(--ink-color);
      letter-spacing: 1px;
      margin: 0px;
+     font-weight: bold;
 }
 
 .eyebrow {
      font-family: var(--body-text-font-family);
-     font-size: 15px;
+     font-size: 18px;
      color: var(--ink-color);
-     opacity: 0.6;
-     font-weight: bold;
+     opacity: 0.8;
+     font-weight: normal;
      letter-spacing: 0.5px;
      margin: 0px;
      margin-bottom: var(--space-xs);
@@ -236,12 +241,12 @@ body {
      background-position: center;
 }
 .gallery #gallery-img-3 {
-     background: url(imgs/gallery/pexels-studio-naae-15863863-15554361.avif);
+     background: url(imgs/gallery/coffee.avif);
      background-size: cover;
      background-position: center;
 }
 .gallery #gallery-img-4 {
-     background: url(imgs/gallery/pexels-sungwoo-park-774864686-35223041.avif);
+     background: url(imgs/gallery/pexels-qhung999-28734208.avif);
      background-size: cover;
      background-position: center;
 }
@@ -264,6 +269,52 @@ body {
           text-align: center;
           color: var(--ink-color);
           font-weight: bold;
+}
+
+.menu {
+     padding: var(--space-xl);
+     width: 100%;
+     display: flex;
+     justify-content: center;
+     background: #F7F7F7;
+}
+
+.menu .menu-img {
+     height: 1500px;
+}
+
+.faq {
+     padding: var(--space-xxl);
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     background: var(--bg-color);
+}
+
+.faq-container {
+     width: 100%;
+     margin-top: var(--space-lg);
+}
+.faq details {
+     border-bottom: 1px solid rgba(0,0,0,0.2);
+     padding: var(--space-lg);
+     background: #F1F4EC;
+}
+
+.faq details summary {
+     display: flex;
+     justify-content: space-between;
+     cursor: pointer;
+}
+.faq .body-text {
+     padding-top: var(--space-md);
+}
+.faq .sub-headline {
+     font-weight: normal;
+}
+
+.faq .headline {
+     text-align: center;
 }
 
 @media (max-width: 1000px) {
@@ -386,5 +437,15 @@ body {
      }
      .gallery-container #card-3 .body-text {
           font-size: 16px;
+     }
+
+     .menu .menu-img {
+          width: 90vw;
+          height: auto;
+     }
+
+     .faq {
+          padding: var(--space-lg) var(--space-md);
+          --sub-headline-font-size: 35px;
      }
 }
