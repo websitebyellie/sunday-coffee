@@ -284,11 +284,12 @@ body::-webkit-scrollbar {
 }
 
 .faq {
-     padding: var(--space-xxl);
+     padding: var(--space-xxl) 0px;;
      display: flex;
      flex-direction: column;
      align-items: center;
      background: var(--bg-color);
+     padding-bottom: 0px;;
 }
 
 .faq-container {
@@ -315,6 +316,109 @@ body::-webkit-scrollbar {
 
 .faq .headline {
      text-align: center;
+}
+
+.form {
+     width: 100%;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     background: var(--accent-color);
+     padding: var(--space-xl)
+}
+
+form {
+     display: flex;
+     flex-direction: column;
+     width: 70%;
+}
+.form input, .form textarea, .form select {
+     padding: var(--space-md) var(--space-md);
+     background: var(--card-accent-color);
+     border: 1px solid rgba(0,0,0,0.4);
+     appearance: none;
+     -webkit-appearance: none;
+}
+
+.form label {
+     margin-top: var(--space-md);
+}
+
+.form .select-wrapper {
+     display: flex;
+     align-items: flex-end;
+     width: 100%;
+     grid-template-columns: repeat(2, 1fr);
+     gap: var(--space-lg)
+}
+.form .selectA, .form .selectB {
+     display: flex;
+     flex-direction: column;
+     width: 50%;
+}
+
+
+.form select::selection {
+     display: none;
+}
+
+.form .cta {
+     margin-top: var(--space-lg);
+     
+}
+
+.footer {
+     width: 60%;
+     margin: 0 auto;
+     padding: var(--space-xl);
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+}
+
+.footer-wrapper {
+     display: flex;
+     gap: var(--space-md);
+     margin-top: var(--space-xl);
+}
+
+.footer .cta {
+     padding: 0px var(--space-xs);
+     background: none;
+     color: var(--ink-color);
+     font-size: 25px;
+     font-weight: bold;
+     position: relative;
+     z-index: 0;
+     margin-top: var(--space-lg);
+}
+
+.footer .cta::after {
+     content: "";
+     position: absolute;
+     left: 0px;
+     bottom: -3px;
+     width: 100%;
+     height: 12px;
+     background: url(imgs/assets/line-highlight-scribble-underline-2-c37b8.webp) no-repeat;
+     background-size: cover;
+     transform: rotate(-2deg);
+}
+
+
+.copyright {
+     width: 90%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     margin: 0 auto;
+     flex-direction: column;
+     margin-bottom: var(--space-md);
+}
+
+.copyright-img {
+     width: 100%;
+     max-width: 500px;
 }
 
 @media (max-width: 1000px) {
@@ -438,14 +542,51 @@ body::-webkit-scrollbar {
      .gallery-container #card-3 .body-text {
           font-size: 16px;
      }
-
+     .menu {
+          padding: 0px;
+     }
      .menu .menu-img {
-          width: 90vw;
+          width: 100%;
           height: auto;
      }
 
-     .faq {
-          padding: var(--space-lg) var(--space-md);
+     .faq-container {
+          padding: var(--space-lg) 0px;
           --sub-headline-font-size: 35px;
+          padding-bottom: 0px;
      }
+
+     .form {
+          padding: var(--space-sm)
+     }
+     form {
+          width: 100%;
+     }
+
+     .footer {
+          width: 100%;
+          padding: var(--space-lg) var(--space-md);
+     }
+
+     .footer-wrapper {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: var(--space-lg);
+          margin-top: var(--space-lg);
+     }
+
+     .footer-card .cta {
+          margin-top: var(--space-md);
+          background: var(--accent-color);
+          padding: var(--space-md);
+          color: white;
+     }
+
+     .footer-card {
+          display: flex;
+          flex-direction: column;
+          gap: var(--space-sm)
+     }
+
+     
 }
